@@ -1,0 +1,6 @@
+{
+  "name": "Feliz Cumpleaños Estherlina",
+  "description": "Una divertida e interactiva tarjeta de feliz cumpleaños para Wisin con un simio bailarín, música, sonidos y fuegos artificiales.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
